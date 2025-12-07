@@ -1,0 +1,7 @@
+{
+  "name": "Kizuna - 交換日記",
+  "description": "一個溫暖的小圈子交換日記應用。支援手寫、塗鴉與文字，讓好友間的互動更加真實與私密。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
